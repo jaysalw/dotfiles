@@ -4,4 +4,5 @@ ECHO "PRESS CTRL+C NOW IF YOU DO NOT HAVE ALL DEPS INSTALLED"
 ECHO "LinOffice Idle Stop ensures ram isn't constantly used by windows vm for ms office. This requires LinOffice to be setup and installed."
 PUT linoffice-idle-stop.sh IN ~/.local/bin/
 EXECUTE "chmod +x ~/.local/bin/linoffice-idle-stop.sh"
+
 END FETCH
